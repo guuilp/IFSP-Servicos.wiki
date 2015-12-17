@@ -1,4 +1,3 @@
-### Sobre o projeto
 O IFSP Serviços é um aplicativo para plataforma Android desenvolvido durante o trabalho de conclusão de curso (TCC) do aluno Guilherme Lima Pereira do curso de Análise e Desenvolvimento de Sistemas do IFSP - Campus Hortolândia
 
 **_Abstract._** Applications for mobile devices provide mobility to users regarding the access to information. At the Federal Institute of Education, Science and Technology of São Paulo, the main system for querying grades, attendance and other relevant information for the academic day-to-day is the Web Diário. However, its interface is not responsive, making its access through a mobile device browser virtually impossible. This work presents the development of an Android Application to query the Web Diário data, benefiting the students with access to the useful information of his academic life.
